@@ -1,7 +1,7 @@
 # Class ArrayList<T>
 
 ## Interfaces implemented:
-List<T>, Iterable<T>
+[List<T>](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/List), Iterable<T>
 
 ## Methods:
 add (t:T) : boolean
