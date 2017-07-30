@@ -1,4 +1,4 @@
-Welcome to the typescriptcollectionsframework wiki!
+Welcome to the Typescript Collections Framework wiki!
 
 # Release 0.4.0
 ArrayList, TreeMap, and TreeSet are all available for use now.   
