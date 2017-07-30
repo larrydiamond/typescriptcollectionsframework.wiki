@@ -4,7 +4,7 @@
 Collection
 
 ## Implemented by:
-ArrayList
+[ArrayList](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/ArrayList)
 
 ## Methods:
 get(index:number):T
