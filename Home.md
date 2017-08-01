@@ -1,5 +1,8 @@
 Welcome to the Typescript Collections Framework wiki!
 
+# Release 0.4.2
+Patch release fixing parameters for ArrayList.addAll()
+
 # Release 0.4.1
 Patch release making Comparator visible so that TreeMaps and TreeSets are truly accessible
 
