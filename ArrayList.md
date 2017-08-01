@@ -10,7 +10,7 @@ Appends the specified element to the end of this list
 addElement (index:number, t:T) : void  
 Inserts the specified element at the specified position in this list. Shifts the element currently at that position (if any) and any subsequent elements to the right (adds one to their indices).
 
-addAll (index:number, c:Collection<T>) : boolean  
+addAll (c:Collection<T>, index?:number) : boolean  
 Inserts all of the elements in the specified collection into this list, starting at the specified position. Shifts the element currently at that position (if any) and any subsequent elements to the right (increases their indices). The new elements will appear in the list in the order that they are returned by the specified collection's iterator.
 
 remove (index:number) : T  
