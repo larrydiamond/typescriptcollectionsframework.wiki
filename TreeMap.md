@@ -1,0 +1,40 @@
+# Class TreeMap<K,V>
+
+## Interfaces implemented:
+
+## Methods:
+clear () : void
+Removes all of the mappings from this map. The map will be empty after this call returns.
+
+comparator () : Comparator<K>
+Returns the comparator used to order the keys in this map
+
+size () : number
+Returns the number of key-value mappings in this map.
+
+put (key:K, value:V) : V
+Associates the specified value with the specified key in this map. If the map previously contained a mapping for the key, the old value is replaced.
+
+containsKey (key:K) : boolean
+Returns true if this map contains a mapping for the specified key.   This method uses the comparator for the map to find the specified key
+
+get (key:K) : V
+Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
+
+remove (key:K) : V
+Removes the mapping for this key from this TreeMap if present.
+
+firstKey () : K
+Returns the first (lowest) key currently in this map.
+
+firstEntry () : MapEntry<K,V> 
+Returns a key-value mapping associated with the least key in this map, or null if the map is empty.
+
+lastKey () : K
+Returns the last (highest) key currently in this map.
+
+lastEntry () : MapEntry<K,V>
+Returns a key-value mapping associated with the least key in this map, or null if the map is empty.
+
+set(index:number, element:T) : T  
+Replaces the element at the specified position in this list with the specified element.
