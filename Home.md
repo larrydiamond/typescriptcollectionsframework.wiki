@@ -1,5 +1,8 @@
 Welcome to the Typescript Collections Framework wiki!
 
+# Release 0.4.3
+Patch release fixing TreeMap iteration
+
 # Release 0.4.2
 Patch release fixing parameters for ArrayList.addAll()
 
