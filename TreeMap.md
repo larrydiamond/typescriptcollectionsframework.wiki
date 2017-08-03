@@ -4,6 +4,8 @@ A binary tree based [NavigableMap](https://github.com/larrydiamond/typescriptcol
 
 At some point the implementation will be changed to a Red Black tree or similar implementation to improve performance.   
 
+This class is a member of the [TypeScript Collections Framework](https://github.com/larrydiamond/typescriptcollectionsframework).
+
 This class should be familiar to Java developers who have used the TreeMap class in its Collections Framework.
 
 # O notation 
