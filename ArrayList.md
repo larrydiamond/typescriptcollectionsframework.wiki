@@ -1,5 +1,18 @@
 # Class ArrayList<T>
 
+Resizable-array implementation of the [List](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/List) interface. 
+
+This class is a member of the [TypeScript Collections Framework](https://github.com/larrydiamond/typescriptcollectionsframework).
+
+This class should be familiar to Java developers who have used the ArrayList class in its Collections Framework.
+
+# O notation 
+
+| Access | Search | Insert | Delete
+| --- | --- | --- | --- |
+| O(1) | O(n) | O(n) | O(n) |
+
+
 ## Interfaces implemented:
 [List](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/List), Iterable<T>
 
