@@ -1,5 +1,15 @@
 # Class TreeMap
 
+A binary tree based [NavigableMap](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/NavigableMap) implementation.   The map is sorted based on the Comparator provided at map creation time.   
+
+At some point the implementation will be changed to a Red Black tree or similar implementation to improve performance.   
+
+# O notation 
+
+| Access | Search | Insert | Delete
+| --- | --- | --- | --- |
+| O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
+
 ## Interfaces implemented:
 [NavigableMap](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/NavigableMap)
 
