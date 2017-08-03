@@ -5,7 +5,7 @@ Unlike sets, lists typically allow duplicate elements.  Lists are zero based.
 
 Many of the methods of this class accept number values for integer offsets into this list.   Only integer offsets are valid, the behavior of using non-integer values with this class is not currently defined.
 
-This class is a member of the [TypeScript Collections Framework](https://github.com/larrydiamond/typescriptcollectionsframework).
+This interface is a member of the [TypeScript Collections Framework](https://github.com/larrydiamond/typescriptcollectionsframework).
 
 This interface should be familiar to Java developers who have used the List interface in its Collections Framework.
 
