@@ -12,7 +12,7 @@ This class should be familiar to Java developers who have used the ArrayList cla
 
 | Access | Search | Insert | Delete
 | --- | --- | --- | --- |
-| O(1) | O(n) | O(n) | O(n) |
+| O(1) | O(n) | O(1) | O(n) |
 
 
 ## Interfaces implemented:
