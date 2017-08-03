@@ -2,6 +2,8 @@
 
 Resizable-array implementation of the [List](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/List) interface. 
 
+Many of the methods of this class accept number values for integer offsets into this list.   Only integer offsets are valid, the behavior of using non-integer values with this class is not currently defined.
+
 This class is a member of the [TypeScript Collections Framework](https://github.com/larrydiamond/typescriptcollectionsframework).
 
 This class should be familiar to Java developers who have used the ArrayList class in its Collections Framework.
