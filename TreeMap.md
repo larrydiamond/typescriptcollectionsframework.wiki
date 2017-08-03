@@ -39,6 +39,12 @@ Returns the value to which the specified key is mapped, or null if this map cont
 remove (key:K) : V      
 Removes the mapping for this key from this TreeMap if present.
 
+ceilingEntry (key:K) : MapEntry<K,V>     
+Returns a key-value mapping associated with the least key greater than or equal to the given key, or null if there is no such key.
+
+ceilingKey (key:K) : K      
+Returns the least key greater than or equal to the given key, or null if there is no such key.
+
 firstKey () : K     
 Returns the first (lowest) key currently in this map.
 
@@ -50,6 +56,3 @@ Returns the last (highest) key currently in this map.
 
 lastEntry () : MapEntry<K,V>     
 Returns a key-value mapping associated with the least key in this map, or null if the map is empty.
-
-set(index:number, element:T) : T      
-Replaces the element at the specified position in this list with the specified element.
