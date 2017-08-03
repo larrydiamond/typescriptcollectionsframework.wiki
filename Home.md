@@ -1,5 +1,8 @@
 Welcome to the Typescript Collections Framework wiki!
 
+# Release 0.4.4
+Patch release new ceiling methods for TreeMap and TreeSet.   Floors, highers, and lowers to follow in future patches
+
 # Release 0.4.3
 Patch release fixing TreeMap iteration
 
