@@ -1,4 +1,4 @@
-# Class TreeMap<K,V>
+# Class TreeMap
 
 ## Interfaces implemented:
 [NavigableMap](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/NavigableMap)
