@@ -1,6 +1,7 @@
 # Class TreeMap<K,V>
 
 ## Interfaces implemented:
+[NavigableMap](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/NavigableMap)
 
 ## Methods:
 clear () : void
