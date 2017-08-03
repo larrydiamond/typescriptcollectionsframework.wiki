@@ -3,7 +3,7 @@
 An ordered collection.  The user of this interface has precise control over where in the list each element is inserted. The user can access elements by their integer index (position in the list), and search for elements in the list.
 Unlike sets, lists typically allow duplicate elements.  Lists are zero based.
 
-Many of the methods of this class accept number values for integer offsets into this list.   Only integer offsets are valid, the behavior of using non-integer values with this class is not currently defined.
+Many of the methods of this interface accept number values for integer offsets into this list.   Only integer offsets are valid, the behavior of using non-integer values with this interface is not currently defined.
 
 This interface is a member of the [TypeScript Collections Framework](https://github.com/larrydiamond/typescriptcollectionsframework).
 
