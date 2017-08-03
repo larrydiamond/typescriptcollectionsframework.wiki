@@ -1,7 +1,40 @@
 Welcome to the Typescript Collections Framework wiki!
 
+The goal of this project is to provide Java developers now using AngularJS a similar set of Collections that we all had when coding in Java.   The goal is to provide a better set of classes and to integrate in with AngularJS and TypeScript.
+
+# O notation for each class
+{| class="wikitable"
+|-
+! Class
+! Access
+! Search
+! Insert
+! Delete
+|-
+| ArrayList
+| O(1)
+| O(n)
+| O(n)
+| O(n)
+|-
+| TreeSet/TreeMap
+| O(log(n))
+| O(log(n))
+| O(log(n))
+| O(log(n))
+|-
+| HashSet/HashMap
+| O(1)
+| O(1)
+| O(1)
+| O(1)
+|}
+
+
+
+
 # Release 0.4.4
-Patch release new ceiling methods for TreeMap and TreeSet.   Floors, highers, and lowers to follow in future patches
+Patch release new ceiling methods for TreeMap and TreeSet.   Floor, higher, and lower to follow in future patches
 
 # Release 0.4.3
 Patch release fixing TreeMap iteration
