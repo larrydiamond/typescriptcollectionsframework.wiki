@@ -33,3 +33,5 @@ Associates the specified value with the specified key in this map. If the map pr
 size () : number   
 Returns the number of key-value mappings in this map.
 
+clear () : void
+Removes all of the mappings from this map. The map will be empty after this call returns.
