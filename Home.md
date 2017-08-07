@@ -11,6 +11,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.4.5      
+Patch release HashMap first few methods
+
 # Release 0.4.4
 Patch release new ceiling methods for TreeMap and TreeSet.   Floor, higher, and lower to follow in future patches
 
