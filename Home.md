@@ -7,6 +7,7 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | Class | Access | Search | Insert | Delete
 | --- | --- | --- | --- | --- |
 | ArrayList | O(1) | O(n) | O(1) | O(n) |
+| LinkedList | O(n) or O(1) | O(n) | O(n) or O(1) | O(n) or O(1) |
 | TreeSet/TreeMap | O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
