@@ -11,6 +11,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.5.0     
+Minor release for LinkedList class
+
 # Release 0.4.5      
 Patch release HashMap first few methods
 
