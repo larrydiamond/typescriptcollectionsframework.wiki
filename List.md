@@ -14,6 +14,7 @@ Collection
 
 ## Implemented by:
 [ArrayList](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/ArrayList)
+[LinkedList](https://github.com/larrydiamond/typescriptcollectionsframework/wiki/LinkedList)
 
 ## Methods:
 get(index:number):T  
