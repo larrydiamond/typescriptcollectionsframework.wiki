@@ -12,7 +12,7 @@ This class should be familiar to Java developers who have used the LinkedList cl
 
 | Access | Search | Insert | Delete
 | --- | --- | --- | --- |
-| O(n) or O(1) | O(n) | O(n) or O(1) | O(n) or O(1) |
+| O(n) | O(n) | O(n) | O(n) |
 
 
 ## Interfaces implemented:
