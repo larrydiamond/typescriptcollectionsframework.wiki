@@ -12,6 +12,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.5.3    
+Performance improvements for HashMap
+
 # Release 0.5.2     
 NavigableMap methods for TreeMap
 
