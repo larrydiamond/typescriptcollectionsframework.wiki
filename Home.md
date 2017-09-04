@@ -12,6 +12,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.6.0    
+HashSet is ready for real use
+
 # Release 0.5.7    
 HashSet patches
 
