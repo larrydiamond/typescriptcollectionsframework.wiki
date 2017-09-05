@@ -12,6 +12,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.7.2    
+Hash iteration patch
+
 # Release 0.7.1    
 Bug fixes removing equals methods no longer needed
 
