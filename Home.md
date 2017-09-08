@@ -12,6 +12,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.7.5
+set.remove
+
 # Release 0.7.4
 Tree iteration patch
 
