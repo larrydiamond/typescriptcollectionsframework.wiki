@@ -12,6 +12,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.8.0
+JSet Mutability
+
 # Release 0.7.9
 Refactoring to use ImmutableMap
 
