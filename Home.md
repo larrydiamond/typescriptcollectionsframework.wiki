@@ -12,6 +12,9 @@ The goal of this project is to provide Java developers now using AngularJS a sim
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
 
 
+# Release 0.8.1
+TreeMap bug fix, also affected TreeSet.   Upgrading recommended
+
 # Release 0.8.0
 JSet Mutability
 
