@@ -14,7 +14,7 @@ This generic collection framework supports TypeScript classes and native JavaScr
 | LinkedList [TypeDoc](https://larrydiamond.github.io/typescriptcollectionsframework/typedoc/classes/_linkedlist_.linkedlist.html) [Tutorial](https://github.com/larrydiamond/typescriptcollectionsframeworktutorial/blob/master/linkedlist.ts) | O(n) | O(n) | O(n) | O(n) |
 | TreeSet/TreeMap | O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
 | SkipListSet/SkipListMap | O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
-| HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
+| HashSet [TypeDoc](https://larrydiamond.github.io/typescriptcollectionsframework/typedoc/classes/_hashset_.hashset.html) [Tutorial](https://github.com/larrydiamond/typescriptcollectionsframeworktutorial/blob/master/hashset.ts) /HashMap | O(1) | O(1) | O(1) | O(1) |
 | LinkedHashSet/LinkedHashMap | O(1) | O(1) | O(1) | O(1) |
 | NavigableHashSet/NavigableHashMap | O(1) | O(1) | O(1) | O(1) |
 
