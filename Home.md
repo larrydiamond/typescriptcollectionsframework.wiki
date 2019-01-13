@@ -10,7 +10,7 @@ This generic collection framework supports TypeScript classes and native JavaScr
 
 | Class | Access | Search | Insert | Delete
 | --- | --- | --- | --- | --- |
-| [ArrayList](https://larrydiamond.github.io/typescriptcollectionsframework/typedoc/classes/_arraylist_.arraylist.html) | O(1) | O(n) | O(1) | O(n) |
+| [ArrayList](https://larrydiamond.github.io/typescriptcollectionsframework/typedoc/classes/_arraylist_.arraylist.html) [Tutorial](https://github.com/larrydiamond/typescriptcollectionsframeworktutorial/blob/master/arraylist.ts) | O(1) | O(n) | O(1) | O(n) |
 | LinkedList | O(n) | O(n) | O(n) | O(n) |
 | TreeSet/TreeMap | O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
 | SkipListSet/SkipListMap | O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
