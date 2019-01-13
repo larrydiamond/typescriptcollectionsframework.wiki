@@ -13,5 +13,8 @@ This generic collection framework supports TypeScript classes and native JavaScr
 | ArrayList | O(1) | O(n) | O(1) | O(n) |
 | LinkedList | O(n) | O(n) | O(n) | O(n) |
 | TreeSet/TreeMap | O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
+| SkipListSet/SkipListMap | O(log(n)) | O(log(n)) | O(log(n)) | O(log(n)) |
 | HashSet/HashMap | O(1) | O(1) | O(1) | O(1) |
+| LinkedHashSet/LinkedHashMap | O(1) | O(1) | O(1) | O(1) |
+| NavigableHashSet/NavigableHashMap | O(1) | O(1) | O(1) | O(1) |
 
