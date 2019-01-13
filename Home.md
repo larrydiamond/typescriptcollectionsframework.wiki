@@ -2,6 +2,10 @@ Welcome to the Typescript Collections Framework wiki!
 
 The goal of this project is to provide Java developers now using AngularJS a similar set of Collections that we all had when coding in Java.   The goal is to provide a better set of classes and to integrate in with AngularJS and TypeScript.
 
+We made an awesome simple demo project, and it's available at https://github.com/larrydiamond/typescriptcollectionsframeworktutorial
+
+This generic collection framework supports TypeScript classes and native JavaScript types.   Classes do not need to implement any particular method or methods to fully work with this Framework.
+
 # O notation for each class
 
 | Class | Access | Search | Insert | Delete
